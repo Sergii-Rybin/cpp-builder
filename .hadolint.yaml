@@ -1,0 +1,4 @@
+# Monthly scheduled builds intentionally pull the latest Ubuntu 26.04 package
+# updates; pinning every apt patch version would break unattended rebuilds.
+ignored:
+  - DL3008

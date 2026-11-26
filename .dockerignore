@@ -1,5 +1,6 @@
 .git/
 .github/
+.hadolint.yaml
 README.md
 *.log
 .DS_Store
