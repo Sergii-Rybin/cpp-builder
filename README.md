@@ -5,7 +5,7 @@ Containerized Modern **C++23** development & CI image (`ghcr.io/sergii-rybin/cpp
 ## Included Toolchain
 
 - **Compilers & Stdlibs**: GCC 16 (`g++-16`), Clang 22 (`clang++-22`, `libc++-22-dev`, `libclang-rt-22-dev`)
-- **Build & Packaging**: CMake 4.5.1, Ninja, `vcpkg` (`/opt/vcpkg`, `/vcpkg`), `ccache`, `pkg-config`, `jq`
+- **Build & Packaging**: CMake 4.5.1, Ninja, `vcpkg` (`/opt/vcpkg`, `/vcpkg`), `ccache`, `patchelf`, `pkg-config`, `jq`
 - **Linkers & Analysis**: `lld-22`, `mold`, `clang-tidy-22`, `clang-format-22`, `clangd-22`, `gdb`, `lldb-22`, `valgrind`
 - **Windows Cross-Compilation**: `llvm-mingw` (`/opt/llvm-mingw`) + `wine` / `wine64`
 

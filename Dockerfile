@@ -83,7 +83,8 @@ RUN git clone --depth 1 https://github.com/microsoft/vcpkg.git "${VCPKG_ROOT}" \
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     --mount=type=cache,target=/var/lib/apt/lists,sharing=locked \
     apt-get update && apt-get install -y --no-install-recommends \
-    ccache
+    ccache \
+    patchelf
 
 # 6. Windows cross-compilation & testing (llvm-mingw with libc++ + Wine)
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
